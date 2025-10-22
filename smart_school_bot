@@ -1,0 +1,7 @@
+smart_school_bot/
+ ┣ 📄 main.py
+ ┣ 📄 requirements.txt
+ ┣ 📄 Procfile
+ ┣ 📄 users.json
+ ┣ 📄 banned.json
+ ┗ 📄 README.md
